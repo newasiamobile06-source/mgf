@@ -1,0 +1,8 @@
+{
+  "name": "SpecAtlas",
+  "description": "Comprehensive smartphone hardware specifications, lab benchmarks, 1:1 true-scale size comparison, and side-by-side device comparison tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
